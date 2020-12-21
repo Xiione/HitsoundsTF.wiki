@@ -1,4 +1,4 @@
-```
+```yaml
 ## GENERAL CONFIG ##
 
 # Should the plugin check for a newer version on enable?
