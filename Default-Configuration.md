@@ -1,5 +1,4 @@
-`
-## GENERAL CONFIG ##
+```## GENERAL CONFIG ##
 
 # Should the plugin check for a newer version on enable?
 # Players with the proper permissions will be notified on join.
@@ -70,4 +69,4 @@ default-killsound-high-damage-pitch: 0.5
 # NOTE: This will disable hitsounds and killsounds for all vanilla projectile attacks.
 # NOTE: Requires restart
 enable-crackshot: false
-`
+```
