@@ -73,8 +73,9 @@ The provided argument must be a float value between 0.5 and 2.0, inclusive.
 `/hsadmin <player> <hitsound|killsound> [<setting> <value>]`  
 **Permission: hitsoundstf.set.admin**  
 Check or change the hitsound or killsound settings of an online player. This command can also be used by the console.
-The latter two arguments use the same structure and syntax as the `hitsound` and `killsound` commands.
-***
+The latter two arguments use the same structure and syntax as the `hitsound` and `killsound` commands.  
+
+
 #  Additional Permissions
 **hitsoundstf.\***: Allows full plugin administrator access (Default: OP)  
 Children:  
@@ -104,4 +105,3 @@ Children: Same as **hitsoundstf.set.all**, excluding:
 ***
 **hitsoundstf.hitsound.sound.all**: Permission to change hitsound to ANY sound effect  
 **hitsoundstf.hitsound.sound.all**: Permission to change killsound to ANY sound effect  
-***
