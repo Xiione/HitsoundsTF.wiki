@@ -104,4 +104,4 @@ Children: Same as **hitsoundstf.set.all**, excluding:
 * hitsoundstf.killsound.sound.all
 ***
 **hitsoundstf.hitsound.sound.all**: Permission to change hitsound to ANY sound effect  
-**hitsoundstf.hitsound.sound.all**: Permission to change killsound to ANY sound effect  
+**hitsoundstf.killsound.sound.all**: Permission to change killsound to ANY sound effect  
