@@ -1,4 +1,5 @@
-```## GENERAL CONFIG ##
+```
+## GENERAL CONFIG ##
 
 # Should the plugin check for a newer version on enable?
 # Players with the proper permissions will be notified on join.
