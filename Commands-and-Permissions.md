@@ -76,7 +76,7 @@ The provided argument must be a float value between 0.5 and 2.0, inclusive.
 
 `/ks custom <sound>`  
 **Permission: hitsoundstf.killsound.custom**  
-Change your hitsound to a custom sound of the given internal name. See [Using Custom Sounds](https://github.com/Xiione/HitsoundsTF/wiki/Using-Custom-Sounds).
+Change your killsound to a custom sound of the given internal name. See [Using Custom Sounds](https://github.com/Xiione/HitsoundsTF/wiki/Using-Custom-Sounds).
 ***
 `/hsadmin <player> <hitsound|killsound> [<setting> <value>]`  
 **Permission: hitsoundstf.set.admin**  
