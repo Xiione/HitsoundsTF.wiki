@@ -23,7 +23,7 @@ Toggle your hitsound on or off. If no argument is supplied, it is toggled from i
 `/hs sound <sound>`  
 **Permission: hitsoundstf.hitsound.sound.\<sound\>**  
 Change your hitsound effect to the given [Sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) value.  
-Both the command argument and permission are CASE SENSITIVE. (e.g. `hitsoundstf.hitsound.sound.ENTITY_PLAYER_LEVELUP`)
+Both the command argument and permission are CASE-SENSITIVE. (e.g. `hitsoundstf.hitsound.sound.ENTITY_PLAYER_LEVELUP`)
 
 `/hs volume <volume>`  
 **Permission: hitsoundstf.hitsound.volume**  
@@ -41,6 +41,10 @@ Change your hitsound high damage pitch bound. This means that damage dealt at or
 The provided argument must be a float value between 0.5 and 2.0, inclusive.  
 
 For damage dealt between low-damage and high-damage, the pitch is scaled between the lowdmgpitch and highdmgpitch values, depending on which of the two is greater. If your lowdmgpitch and highdmgpitch values are equal, the SAME pitch will be played for all damage dealt.
+
+`/hs custom <sound>`  
+**Permission: hitsoundstf.hitsound.custom**  
+Change your hitsound to a custom sound of the given internal name. The sound name is CASE-SENSITIVE. See [Using Custom Sounds](https://github.com/Xiione/HitsoundsTF/wiki/Using-Custom-Sounds).
 ***
 `/killsound`  
 **Aliases**: `ks`  
@@ -69,11 +73,15 @@ The provided argument must be a float value between 0.5 and 2.0, inclusive.
 **Permission: hitsoundstf.killsound.highdmgpitch**  
 Change your killsound high damage pitch bound.  
 The provided argument must be a float value between 0.5 and 2.0, inclusive.  
+
+`/ks custom <sound>`  
+**Permission: hitsoundstf.killsound.custom**  
+Change your hitsound to a custom sound of the given internal name. See [Using Custom Sounds](https://github.com/Xiione/HitsoundsTF/wiki/Using-Custom-Sounds).
 ***
 `/hsadmin <player> <hitsound|killsound> [<setting> <value>]`  
 **Permission: hitsoundstf.set.admin**  
 Check or change the hitsound or killsound settings of an online player. This command can also be used by the console.
-The latter two arguments use the same structure and syntax as the `hitsound` and `killsound` commands.  
+The final two arguments use the same structure and syntax as the `hitsound` and `killsound` commands.  
 
 
 #  Additional Permissions
@@ -84,6 +92,9 @@ Children:
 * hitsoundstf.set.all
 ***
 **hitsoundstf.notifyupdate**: Permission to receive notification when plugin is outdated (Default: false)
+***
+**hitsoundstf.hitsound.sound.all**: Permission to change hitsound to ANY sound effect  
+**hitsoundstf.killsound.sound.all**: Permission to change killsound to ANY sound effect  
 ***
 **hitsoundstf.set.all**: Permission to freely modify all personal hitsound and killsound settings  
 Children:
@@ -97,11 +108,12 @@ Children:
 * hitsoundstf.killsound.volume
 * hitsoundstf.killsound.lowdmgpitch
 * hitsoundstf.killsound.highdmgpitch
+* hitsoundstf.hitsound.custom
+* hitsoundstf.killsound.custom
 ***
 **hitsoundstf.set.limited**: Permission to modify all personal hitsound and killsound settings except sound effect  
-Children: Same as **hitsoundstf.set.all**, excluding:  
+Children: Same as **hitsoundstf.set.all**, EXCLUDING:  
 * hitsoundstf.hitsound.sound.all
 * hitsoundstf.killsound.sound.all
-***
-**hitsoundstf.hitsound.sound.all**: Permission to change hitsound to ANY sound effect  
-**hitsoundstf.killsound.sound.all**: Permission to change killsound to ANY sound effect  
+* hitsoundstf.hitsound.custom
+* hitsoundstf.killsound.custom
