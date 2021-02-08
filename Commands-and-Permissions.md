@@ -1,7 +1,7 @@
 # Commands
 `/hitsoundstf`  
 **Permission: n/a**  
-Display plugin info and version details.
+Display plugin version and details.
 ***
 `/hitsoundstf help [1-3]`  
 **Permission: n/a**  
