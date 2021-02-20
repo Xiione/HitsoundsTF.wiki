@@ -45,6 +45,11 @@ high-damage: 20.0
 # NOTE: Requires restart
 ignore-low-damage: false
 
+# Should attacks that deal NO damage be ignored?
+# Can work in conjunction with ignore-low-damage.
+# NOTE: Requires restart
+ignore-zero-damage: true
+
 # Should melee attacks that deal "overriding" damage during the victim's invincibility period
 # still play a hitsound? This means that damage that doesn't cause the target to begin briefly
 # flash red will be acknowledged by the plugin.
@@ -54,14 +59,14 @@ disable-melee-buffer: false
 ## Player preference defaults ##
 default-enable-hitsounds: true
 
-default-hitsound: ENTITY_EXPERIENCE_ORB_PICKUP
+default-hitsound: BLOCK_NOTE_BLOCK_PLING
 default-hitsound-volume: 1.0
 default-hitsound-low-damage-pitch: 1.0
 default-hitsound-high-damage-pitch: 0.5
 
 default-enable-killsounds: true
 
-default-killsound: ENTITY_PLAYER_LEVELUP
+default-killsound: ENTITY_BLAZE_HURT
 default-killsound-volume: 1.0
 default-killsound-low-damage-pitch: 1.0
 default-killsound-high-damage-pitch: 0.5
