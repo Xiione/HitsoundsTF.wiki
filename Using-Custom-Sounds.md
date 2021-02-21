@@ -39,7 +39,9 @@ In `assets\minecraft`, the files will be registered inside sounds.json, with its
 ### In-game
 Finally, load the resource pack into Minecraft, and once connected to the server with HitsoundsTF installed, set the custom sound as the player's hitsound.  
 
-`/hs custom mycustomhitsound` and `/ks custom mycustomkillsound` or `/hsadmin <player> hitsound custom mycustomhitsound` and `/hsadmin <player> killsound custom mycustomkillsound`  
+`/hs custom mycustomhitsound` and `/ks custom mycustomkillsound`  
+OR  
+`/hsadmin <player> hitsound custom mycustomhitsound` and `/hsadmin <player> killsound custom mycustomkillsound`  
 
 
 Occasionally, if custom sounds are played too rapidly (e.g., from firing an automatic CrackShot weapon that resets invincibility cooldown), the sounds will briefly stop and start again. In Minecraft's log output, this warning is shown:   
